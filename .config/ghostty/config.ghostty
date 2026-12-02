@@ -27,3 +27,6 @@ keybind = global:cmd+grave_accent=toggle_quick_terminal
 # Small quality-of-life settings
 mouse-hide-while-typing = true
 copy-on-select = clipboard
+
+# Advertise a TERM every remote host (and root via sudo) already knows, so backspace etc. work over SSH
+term = xterm-256color
